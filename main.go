@@ -29,6 +29,10 @@ func main() {
 	})
 	api.Post("/projects", controllers.CreateProject)
 	api.Get("/projects", controllers.GetMyProject)
+	api.Get("/lists", controllers.GetMyList)
+	api.Post("/lists", controllers.CreateList)
+	api.Get("/cards", controllers.GetMyCard)
+	api.Post("/cards", controllers.CreateCard)
 
 	app.Listen(":3000")
 }

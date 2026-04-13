@@ -20,7 +20,7 @@ func ConnectDB() {
 
 	fmt.Println("Berhasil terhubung dengan database")
 
-	db.AutoMigrate(&models.User{}, &models.Project{})
+	db.AutoMigrate(&models.User{}, &models.Project{}, &models.List{}, &models.Card{})
 
 	DB = db
 }
