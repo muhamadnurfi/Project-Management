@@ -1,0 +1,18 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+
+# Environment variables (SANGAT PENTING)
+.env
+
+# Dependency directory
+vendor/
+
+# IDE specific folders
+.idea/
+.vscode/
+*.swp
